@@ -1,0 +1,53 @@
+state,region,eia_sept_2026_elec_cents_per_kwh,eia_2025_gas_usd_per_therm,elec_tank_092_usd_yr,hybrid_hpwh_375_usd_yr,gas_tank_064_usd_yr,tankless_gas_095_usd_yr,hpwh_vs_elec_tank_savings_usd_yr
+"United States","National",18.19,1.47,811,199,322,226,612
+"Alabama","South",16.53,1.71,737,181,374,260,556
+"Alaska","West",27.38,1.25,1221,300,273,198,921
+"Arizona","West",15.30,1.81,682,167,396,274,515
+"Arkansas","South",13.85,1.85,618,152,405,280,466
+"California","West",32.35,2.03,1443,354,444,315,1089
+"Colorado","West",16.92,1.07,755,185,234,166,570
+"Connecticut","Northeast",27.44,1.65,1224,300,361,257,924
+"Delaware","South",18.08,1.54,806,198,337,236,608
+"District of Columbia","South",24.96,1.61,1113,273,352,250,840
+"Florida","South",15.25,2.46,680,167,538,370,513
+"Georgia","South",15.58,1.78,695,170,389,270,525
+"Hawaii","West",46.64,5.05,2080,510,1105,768,1570
+"Idaho","West",13.14,0.74,586,144,162,116,442
+"Illinois","Midwest",19.22,1.08,857,210,236,169,647
+"Indiana","Midwest",17.04,1.13,760,186,247,175,574
+"Iowa","Midwest",14.60,1.02,651,160,223,158,491
+"Kansas","Midwest",15.33,1.39,684,168,304,213,516
+"Kentucky","South",14.12,1.38,630,154,302,210,476
+"Louisiana","South",13.28,1.69,592,145,370,256,447
+"Maine","Northeast",30.33,1.86,1353,332,407,289,1021
+"Maryland","South",21.34,1.65,952,233,361,254,719
+"Massachusetts","Northeast",30.27,2.43,1350,331,532,373,1019
+"Michigan","Midwest",21.88,1.06,976,239,232,167,737
+"Minnesota","Midwest",16.54,1.06,738,181,232,164,557
+"Mississippi","South",14.98,1.54,668,164,337,234,504
+"Missouri","Midwest",14.49,1.45,646,159,317,221,487
+"Montana","West",14.28,0.88,637,156,193,137,481
+"Nebraska","Midwest",13.03,1.10,581,143,241,169,438
+"Nevada","West",13.35,1.27,595,146,278,194,449
+"New Hampshire","Northeast",27.12,1.79,1210,297,392,277,913
+"New Jersey","Northeast",24.14,1.37,1077,264,300,214,813
+"New Mexico","West",15.53,0.99,693,170,217,154,523
+"New York","Northeast",29.17,1.70,1301,319,372,265,982
+"North Carolina","South",15.00,1.80,669,164,394,273,505
+"North Dakota","Midwest",12.62,0.92,563,138,201,142,425
+"Ohio","Midwest",18.84,1.34,840,206,293,207,634
+"Oklahoma","South",14.01,1.39,625,153,304,212,472
+"Oregon","West",15.49,1.61,691,169,352,245,522
+"Pennsylvania","Northeast",21.24,1.45,947,232,317,224,715
+"Rhode Island","Northeast",29.14,2.07,1300,319,453,320,981
+"South Carolina","South",15.97,1.68,712,175,368,256,537
+"South Dakota","Midwest",14.75,0.95,658,161,208,147,497
+"Tennessee","South",13.73,1.13,612,150,247,173,462
+"Texas","South",16.01,1.89,714,175,413,287,539
+"Utah","West",13.21,0.98,589,145,214,151,444
+"Vermont","Northeast",24.02,1.74,1071,263,381,268,808
+"Virginia","South",17.03,1.62,760,186,354,247,574
+"Washington","West",14.47,1.62,645,158,354,246,487
+"West Virginia","South",15.64,1.33,698,171,291,204,527
+"Wisconsin","Midwest",19.09,1.04,851,209,228,163,642
+"Wyoming","West",14.09,1.13,628,154,247,174,474

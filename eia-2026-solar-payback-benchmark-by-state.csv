@@ -1,0 +1,53 @@
+state,census_division_or_area,eia_sept_2026_ytd_cents_per_kwh,modeled_8kw_10800kwh_yr1_savings_usd,modeled_simple_payback_yrs_at_280w,modeled_25yr_gross_savings_usd
+"United States","National",18.19,1965,11.4,49113
+"Alabama","South",16.53,1785,12.5,44631
+"Alaska","West",27.38,2957,7.6,73926
+"Arizona","West",15.30,1652,13.6,41310
+"Arkansas","South",13.85,1496,15.0,37395
+"California","West",32.35,3494,6.4,87345
+"Colorado","West",16.92,1827,12.3,45684
+"Connecticut","Northeast",27.44,2964,7.6,74088
+"Delaware","South",18.08,1953,11.5,48816
+"District of Columbia","South",24.96,2696,8.3,67392
+"Florida","South",15.25,1647,13.6,41175
+"Georgia","South",15.58,1683,13.3,42066
+"Hawaii","West",46.64,5037,4.4,125928
+"Idaho","West",13.14,1419,15.8,35478
+"Illinois","Midwest",19.22,2076,10.8,51894
+"Indiana","Midwest",17.04,1840,12.2,46008
+"Iowa","Midwest",14.60,1577,14.2,39420
+"Kansas","Midwest",15.33,1656,13.5,41391
+"Kentucky","South",14.12,1525,14.7,38124
+"Louisiana","South",13.28,1434,15.6,35856
+"Maine","Northeast",30.33,3276,6.8,81891
+"Maryland","South",21.34,2305,9.7,57618
+"Massachusetts","Northeast",30.27,3269,6.9,81729
+"Michigan","Midwest",21.88,2363,9.5,59076
+"Minnesota","Midwest",16.54,1786,12.5,44658
+"Mississippi","South",14.98,1618,13.8,40446
+"Missouri","Midwest",14.49,1565,14.3,39123
+"Montana","West",14.28,1542,14.5,38556
+"Nebraska","Midwest",13.03,1407,15.9,35181
+"Nevada","West",13.35,1442,15.5,36045
+"New Hampshire","Northeast",27.12,2929,7.6,73224
+"New Jersey","Northeast",24.14,2607,8.6,65178
+"New Mexico","West",15.53,1677,13.4,41931
+"New York","Northeast",29.17,3150,7.1,78759
+"North Carolina","South",15.00,1620,13.8,40500
+"North Dakota","Midwest",12.62,1363,16.4,34074
+"Ohio","Midwest",18.84,2035,11.0,50868
+"Oklahoma","South",14.01,1513,14.8,37827
+"Oregon","West",15.49,1673,13.4,41823
+"Pennsylvania","Northeast",21.24,2294,9.8,57348
+"Rhode Island","Northeast",29.14,3147,7.1,78678
+"South Carolina","South",15.97,1725,13.0,43119
+"South Dakota","Midwest",14.75,1593,14.1,39825
+"Tennessee","South",13.73,1483,15.1,37071
+"Texas","South",16.01,1729,13.0,43227
+"Utah","West",13.21,1427,15.7,35667
+"Vermont","Northeast",24.02,2594,8.6,64854
+"Virginia","South",17.03,1839,12.2,45981
+"Washington","West",14.47,1563,14.3,39069
+"West Virginia","South",15.64,1689,13.3,42228
+"Wisconsin","Midwest",19.09,2062,10.9,51543
+"Wyoming","West",14.09,1522,14.7,38043

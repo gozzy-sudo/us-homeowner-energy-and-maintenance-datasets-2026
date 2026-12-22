@@ -1,0 +1,53 @@
+state,eia_electricity_cents_kwh_sep2026_ytd,eia_padd_gas_benchmark,eia_regular_gas_usd_gal_dec14_2026,ev_annual_usd_12k_mi_35_eff90,gas_annual_usd_12k_mi_28mpg,annual_fuel_savings_usd
+"United States",18.19,"US",3.393,692.95,1454.14,761.19
+"Alabama",16.53,"PADD 3 (Gulf Coast)",2.944,629.71,1261.71,632.00
+"Alaska",27.38,"PADD 5 (West Coast ex-CA)",3.916,1043.05,1678.29,635.24
+"Arizona",15.30,"PADD 5 (West Coast ex-CA)",3.916,582.86,1678.29,1095.43
+"Arkansas",13.85,"PADD 3 (Gulf Coast)",2.944,527.62,1261.71,734.10
+"California",32.35,"California (EIA State)",5.051,1232.38,2164.71,932.33
+"Colorado",16.92,"PADD 4 (Rocky Mountain)",3.098,644.57,1327.71,683.14
+"Connecticut",27.44,"PADD 1A (New England)",3.411,1045.33,1461.86,416.52
+"Delaware",18.08,"PADD 1B (Central Atlantic)",3.603,688.76,1544.14,855.38
+"District of Columbia",24.96,"PADD 1B (Central Atlantic)",3.603,950.86,1544.14,593.29
+"Florida",15.25,"PADD 1C (Lower Atlantic)",3.172,580.95,1359.43,778.48
+"Georgia",15.58,"PADD 1C (Lower Atlantic)",3.172,593.52,1359.43,765.90
+"Hawaii",46.64,"PADD 5 (West Coast ex-CA)",3.916,1776.76,1678.29,-98.48
+"Idaho",13.14,"PADD 4 (Rocky Mountain)",3.098,500.57,1327.71,827.14
+"Illinois",19.22,"PADD 2 (Midwest)",3.130,732.19,1341.43,609.24
+"Indiana",17.04,"PADD 2 (Midwest)",3.130,649.14,1341.43,692.29
+"Iowa",14.60,"PADD 2 (Midwest)",3.130,556.19,1341.43,785.24
+"Kansas",15.33,"PADD 2 (Midwest)",3.130,584.00,1341.43,757.43
+"Kentucky",14.12,"PADD 2 (Midwest)",3.130,537.90,1341.43,803.52
+"Louisiana",13.28,"PADD 3 (Gulf Coast)",2.944,505.90,1261.71,755.81
+"Maine",30.33,"PADD 1A (New England)",3.411,1155.43,1461.86,306.43
+"Maryland",21.34,"PADD 1B (Central Atlantic)",3.603,812.95,1544.14,731.19
+"Massachusetts",30.27,"PADD 1A (New England)",3.411,1153.14,1461.86,308.71
+"Michigan",21.88,"PADD 2 (Midwest)",3.130,833.52,1341.43,507.90
+"Minnesota",16.54,"PADD 2 (Midwest)",3.130,630.10,1341.43,711.33
+"Mississippi",14.98,"PADD 3 (Gulf Coast)",2.944,570.67,1261.71,691.05
+"Missouri",14.49,"PADD 2 (Midwest)",3.130,552.00,1341.43,789.43
+"Montana",14.28,"PADD 4 (Rocky Mountain)",3.098,544.00,1327.71,783.71
+"Nebraska",13.03,"PADD 2 (Midwest)",3.130,496.38,1341.43,845.05
+"Nevada",13.35,"PADD 5 (West Coast ex-CA)",3.916,508.57,1678.29,1169.71
+"New Hampshire",27.12,"PADD 1A (New England)",3.411,1033.14,1461.86,428.71
+"New Jersey",24.14,"PADD 1B (Central Atlantic)",3.603,919.62,1544.14,624.52
+"New Mexico",15.53,"PADD 3 (Gulf Coast)",2.944,591.62,1261.71,670.10
+"New York",29.17,"PADD 1B (Central Atlantic)",3.603,1111.24,1544.14,432.90
+"North Carolina",15.00,"PADD 1C (Lower Atlantic)",3.172,571.43,1359.43,788.00
+"North Dakota",12.62,"PADD 2 (Midwest)",3.130,480.76,1341.43,860.67
+"Ohio",18.84,"PADD 2 (Midwest)",3.130,717.71,1341.43,623.71
+"Oklahoma",14.01,"PADD 2 (Midwest)",3.130,533.71,1341.43,807.71
+"Oregon",15.49,"PADD 5 (West Coast ex-CA)",3.916,590.10,1678.29,1088.19
+"Pennsylvania",21.24,"PADD 1B (Central Atlantic)",3.603,809.14,1544.14,735.00
+"Rhode Island",29.14,"PADD 1A (New England)",3.411,1110.10,1461.86,351.76
+"South Carolina",15.97,"PADD 1C (Lower Atlantic)",3.172,608.38,1359.43,751.05
+"South Dakota",14.75,"PADD 2 (Midwest)",3.130,561.90,1341.43,779.52
+"Tennessee",13.73,"PADD 2 (Midwest)",3.130,523.05,1341.43,818.38
+"Texas",16.01,"PADD 3 (Gulf Coast)",2.944,609.90,1261.71,651.81
+"Utah",13.21,"PADD 4 (Rocky Mountain)",3.098,503.24,1327.71,824.48
+"Vermont",24.02,"PADD 1A (New England)",3.411,915.05,1461.86,546.81
+"Virginia",17.03,"PADD 1C (Lower Atlantic)",3.172,648.76,1359.43,710.67
+"Washington",14.47,"PADD 5 (West Coast ex-CA)",3.916,551.24,1678.29,1127.05
+"West Virginia",15.64,"PADD 1C (Lower Atlantic)",3.172,595.81,1359.43,763.62
+"Wisconsin",19.09,"PADD 2 (Midwest)",3.130,727.24,1341.43,614.19
+"Wyoming",14.09,"PADD 4 (Rocky Mountain)",3.098,536.76,1327.71,790.95

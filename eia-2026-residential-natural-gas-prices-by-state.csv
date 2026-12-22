@@ -1,0 +1,53 @@
+state,region,eia_2025_residential_gas_usd_per_mcf,est_usd_per_therm,est_600_therm_winter_bill_usd
+United States,National,15.23,1.47,881
+Alabama,South,17.74,1.71,1026
+Alaska,West,12.95,1.25,749
+Arizona,West,18.78,1.81,1087
+Arkansas,South,19.16,1.85,1109
+California,West,21.07,2.03,1219
+Colorado,West,11.08,1.07,641
+Connecticut,Northeast,17.12,1.65,991
+Delaware,South,15.97,1.54,924
+District of Columbia,South,16.68,1.61,965
+Florida,South,25.51,2.46,1476
+Georgia,South,18.48,1.78,1069
+Hawaii,West,52.38,5.05,3031
+Idaho,West,7.69,0.74,445
+Illinois,Midwest,11.25,1.08,651
+Indiana,Midwest,11.71,1.13,678
+Iowa,Midwest,10.60,1.02,613
+Kansas,Midwest,14.46,1.39,837
+Kentucky,South,14.30,1.38,827
+Louisiana,South,17.51,1.69,1013
+Maine,Northeast,19.31,1.86,1117
+Maryland,South,17.13,1.65,991
+Massachusetts,Northeast,25.22,2.43,1459
+Michigan,Midwest,10.97,1.06,635
+Minnesota,Midwest,10.97,1.06,635
+Mississippi,South,15.94,1.54,922
+Missouri,Midwest,15.04,1.45,870
+Montana,West,9.13,0.88,528
+Nebraska,Midwest,11.46,1.10,663
+Nevada,West,13.14,1.27,760
+New Hampshire,Northeast,18.61,1.79,1077
+New Jersey,Northeast,14.18,1.37,820
+New Mexico,West,10.30,0.99,596
+New York,Northeast,17.60,1.70,1018
+North Carolina,South,18.71,1.80,1083
+North Dakota,Midwest,9.50,0.92,550
+Ohio,Midwest,13.93,1.34,806
+Oklahoma,South,14.37,1.39,831
+Oregon,West,16.71,1.61,967
+Pennsylvania,Northeast,15.05,1.45,871
+Rhode Island,Northeast,21.43,2.07,1240
+South Carolina,South,17.38,1.68,1006
+South Dakota,Midwest,9.81,0.95,568
+Tennessee,South,11.71,1.13,678
+Texas,South,19.59,1.89,1133
+Utah,West,10.19,0.98,590
+Vermont,Northeast,18.00,1.74,1041
+Virginia,South,16.83,1.62,974
+Washington,West,16.84,1.62,974
+West Virginia,South,13.79,1.33,798
+Wisconsin,Midwest,10.74,1.04,621
+Wyoming,West,11.74,1.13,679

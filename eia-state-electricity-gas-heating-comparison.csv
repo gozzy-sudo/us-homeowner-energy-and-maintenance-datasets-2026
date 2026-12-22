@@ -1,0 +1,53 @@
+jurisdiction,census_region,residential_electricity_cents_per_kwh_sep2026_ytd,residential_natural_gas_usd_per_mcf_2025_annual,implied_gas_usd_per_therm_at_10_37_therms_per_mcf,breakeven_cop_vs_95pct_afue_furnace
+"United States",National,18.19,15.23,1.47,3.45
+"Alabama",South,16.53,17.74,1.71,2.69
+"Alaska",West,27.38,12.95,1.25,6.10
+"Arizona",West,15.30,18.78,1.81,2.35
+"Arkansas",South,13.85,19.16,1.85,2.09
+"California",West,32.35,21.07,2.03,4.43
+"Colorado",West,16.92,11.08,1.07,4.41
+"Connecticut",Northeast,27.44,17.12,1.65,4.63
+"Delaware",South,18.08,15.97,1.54,3.27
+"District of Columbia",South,24.96,16.68,1.61,4.32
+"Florida",South,15.25,25.51,2.46,1.73
+"Georgia",South,15.58,18.48,1.78,2.43
+"Hawaii",West,46.64,52.38,5.05,2.57
+"Idaho",West,13.14,7.69,0.74,4.93
+"Illinois",Midwest,19.22,11.25,1.08,4.93
+"Indiana",Midwest,17.04,11.71,1.13,4.20
+"Iowa",Midwest,14.60,10.60,1.02,3.98
+"Kansas",Midwest,15.33,14.46,1.39,3.06
+"Kentucky",South,14.12,14.30,1.38,2.85
+"Louisiana",South,13.28,17.51,1.69,2.19
+"Maine",Northeast,30.33,19.31,1.86,4.54
+"Maryland",South,21.34,17.13,1.65,3.60
+"Massachusetts",Northeast,30.27,25.22,2.43,3.47
+"Michigan",Midwest,21.88,10.97,1.06,5.76
+"Minnesota",Midwest,16.54,10.97,1.06,4.35
+"Mississippi",South,14.98,15.94,1.54,2.71
+"Missouri",Midwest,14.49,15.04,1.45,2.78
+"Montana",West,14.28,9.13,0.88,4.52
+"Nebraska",Midwest,13.03,11.46,1.10,3.28
+"Nevada",West,13.35,13.14,1.27,2.93
+"New Hampshire",Northeast,27.12,18.61,1.79,4.21
+"New Jersey",Northeast,24.14,14.18,1.37,4.92
+"New Mexico",West,15.53,10.30,0.99,4.35
+"New York",Northeast,29.17,17.60,1.70,4.79
+"North Carolina",South,15.00,18.71,1.80,2.32
+"North Dakota",Midwest,12.62,9.50,0.92,3.84
+"Ohio",Midwest,18.84,13.93,1.34,3.91
+"Oklahoma",South,14.01,14.37,1.39,2.81
+"Oregon",West,15.49,16.71,1.61,2.68
+"Pennsylvania",Northeast,21.24,15.05,1.45,4.08
+"Rhode Island",Northeast,29.14,21.43,2.07,3.93
+"South Carolina",South,15.97,17.38,1.68,2.65
+"South Dakota",Midwest,14.75,9.81,0.95,4.34
+"Tennessee",South,13.73,11.71,1.13,3.39
+"Texas",South,16.01,19.59,1.89,2.36
+"Utah",West,13.21,10.19,0.98,3.74
+"Vermont",Northeast,24.02,18.00,1.74,3.85
+"Virginia",South,17.03,16.83,1.62,2.92
+"Washington",West,14.47,16.84,1.62,2.48
+"West Virginia",South,15.64,13.79,1.33,3.27
+"Wisconsin",Midwest,19.09,10.74,1.04,5.13
+"Wyoming",West,14.09,11.74,1.13,3.47
