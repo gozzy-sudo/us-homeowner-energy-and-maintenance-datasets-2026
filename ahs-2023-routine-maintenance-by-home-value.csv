@@ -1,0 +1,5 @@
+dataset,year,universe,reported_home_value_band,valid_responses,weighted_response_coverage_pct,mean_annual_routine_maintenance_usd,margin_of_error_90pct_usd,source
+American Housing Survey,2023,US owner-occupied housing units,Under $250000,6811,89.9,926,52,https://www.census.gov/programs-surveys/ahs/data/2023/ahs-2023-public-use-file--puf-.html
+American Housing Survey,2023,US owner-occupied housing units,$250000-$499999,9450,89.3,1245,53,https://www.census.gov/programs-surveys/ahs/data/2023/ahs-2023-public-use-file--puf-.html
+American Housing Survey,2023,US owner-occupied housing units,$500000-$999999,6604,89.0,1797,103,https://www.census.gov/programs-surveys/ahs/data/2023/ahs-2023-public-use-file--puf-.html
+American Housing Survey,2023,US owner-occupied housing units,$1000000 or more,2318,88.3,2643,249,https://www.census.gov/programs-surveys/ahs/data/2023/ahs-2023-public-use-file--puf-.html

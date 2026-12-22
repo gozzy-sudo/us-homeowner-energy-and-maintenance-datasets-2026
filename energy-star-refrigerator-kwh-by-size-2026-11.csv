@@ -1,0 +1,9 @@
+capacity_lower_ft3_inclusive,capacity_upper_ft3_exclusive,configuration,listing_records_n,median_kwh_per_year,p25_kwh_per_year,p75_kwh_per_year
+16,20,Bottom Freezer,380,469,453,540
+16,20,Top Freezer,336,366,362,379
+20,24,Bottom Freezer,339,588,568,650
+20,24,Side-by-Side,45,600,560,615
+20,24,Top Freezer,116,396,390,469
+24,28,Bottom Freezer,216,692,630,725
+24,28,Side-by-Side,36,646,640,668
+24,28,Top Freezer,21,422,422,425

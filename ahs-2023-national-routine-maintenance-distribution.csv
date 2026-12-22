@@ -1,0 +1,7 @@
+survey_year,geography,annual_spend_min_usd,annual_spend_max_usd,unweighted_responses_in_band_n,valid_reported_responses_n,weighted_response_coverage_pct,weighted_share_pct,moe_90_pp
+2023,United States,0,0,3953,25183,89.4,16.4,0.6
+2023,United States,1,499,6955,25183,89.4,29.7,0.7
+2023,United States,500,999,4870,25183,89.4,19.3,0.5
+2023,United States,1000,1999,4368,25183,89.4,16.7,0.5
+2023,United States,2000,4999,3613,25183,89.4,13.0,0.4
+2023,United States,5000,,1424,25183,89.4,4.9,0.3

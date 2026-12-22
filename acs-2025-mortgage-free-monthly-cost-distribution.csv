@@ -1,0 +1,5 @@
+"survey_year","geography","acs_table","monthly_cost_min_usd","monthly_cost_max_usd","estimated_owner_occupied_housing_units","estimated_total_owner_occupied_units_without_a_mortgage","estimated_share_pct"
+"2025","United States","B25087","0","499","10223715","35883325","28.5"
+"2025","United States","B25087","500","999","15685747","35883325","43.7"
+"2025","United States","B25087","1000","1499","6053959","35883325","16.9"
+"2025","United States","B25087","1500","","3919904","35883325","10.9"
